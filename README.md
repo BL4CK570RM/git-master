@@ -14,3 +14,5 @@
 # change 13
 # change 14
 # change 15
+
+> **Humans only. AI tools are not allowed. See AI_POLICY.md**
